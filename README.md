@@ -5,4 +5,4 @@ for (let i = 1; i <= n; i++) {
     let result = 1;
     result *= i;
 }
-console.log(result);
+console.log(result); 
